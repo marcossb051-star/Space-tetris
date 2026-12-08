@@ -1,0 +1,41 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+    <meta charset="UTF-8">
+    <title>Space Tetris</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <h1>Space Tetris</h1>
+
+    <div id="hud">
+        <div>Pontos: <span id="placar">0</span></div>
+        <div>Recorde: <span id="recorde">0</span></div>
+        <div>Nível: <span id="nivel">1</span></div>
+        <div>Vidas: <span id="vidas">❤️❤️❤️</span></div>
+    </div>
+
+    <div id="campo">
+        <div id="jogador"></div>
+        
+        <div id="tela-mensagem">
+            <h2 id="titulo-mensagem">SPACE TETRIS</h2>
+            <p id="subtitulo-mensagem">Setas/A-D para mover • Espaço para atirar • P para pausar</p>
+            
+            <div id="container-nome">
+                <input type="text" id="input-nome" placeholder="Seu nome (máx. 12)" maxlength="12" autocomplete="off">
+            </div>
+
+            <button id="btn-jogar" onclick="iniciarJogo()">Jogar</button>
+        </div>
+    </div>
+
+    <div id="ranking-container">
+        <h3>🏆 Top 5 Pilotos</h3>
+        <ol id="lista-ranking"></ol>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>
